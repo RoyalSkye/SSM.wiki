@@ -1,0 +1,1 @@
+7.3：存在未测试隐患：OrderHandler与FreelistenHandler中希望直接从前端页面获得VO对象而没有经过字符为空的过滤，可能在运行时产生BUG
